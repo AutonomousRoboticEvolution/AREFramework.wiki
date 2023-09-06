@@ -67,7 +67,7 @@ If you follow the instructions of this section only, the framework will work onl
 
 Install the libraries available via aptitude :
 ```
-sudo apt install libboost-all-dev libeigen3-dev libtbb-dev git cmake
+sudo apt install libeigen3-dev libtbb-dev git cmake
 ```
 
 Install Boost 1.77
@@ -76,7 +76,7 @@ wget https://boostorg.jfrog.io/artifactory/main/release/1.77.0/source/boost_1_77
 tar -xvf boost_1_77_0.tar.gz
 cd boost_1_77_0
 ./bootstrap.sh
-./b2 install --prefix=<where you want to install it, typically /usr/local, run with sudo in this case>
+sudo ./b2 install
 ```
 
 Install V-REP 3.6.2:

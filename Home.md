@@ -6,8 +6,8 @@ The documentation of the ARE project is in three part : the framework, the robot
 
 The software is split into these sections:
 
-* [Software](https://bitbucket.org/autonomousroboticsevolution/evolutionary_robotics_framework/wiki/ARE%20Framework)
-* [Hardware](https://bitbucket.org/autonomousroboticsevolution/evolutionary_robotics_framework/wiki/WP2:%20Physical%20stuff%20index)
+* [Software](https://github.com/AutonomousRoboticEvolution/AREFramework/wiki/ARE-Framework)
+* [Hardware](https://github.com/AutonomousRoboticEvolution/AREFramework/wiki/WP2:-Physical-stuff-index)
 
 
 ## Introduction to the ARE Project 

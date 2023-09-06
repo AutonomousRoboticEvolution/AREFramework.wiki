@@ -24,13 +24,13 @@ If you want to install the framework on a Raspberry Pi, please refer to this [pa
 
 The following pages are explanation of the components of the framework:
 
-* [Parameters for simulation](https://bitbucket.org/autonomousroboticsevolution/evolutionary_robotics_framework/wiki/Obligatory%20parameters%20for%20experiments%20in%20simulation)
-* [Interface for real experiments](https://bitbucket.org/autonomousroboticsevolution/evolutionary_robotics_framework/wiki/Interface%20for%20real%20experiments)
-* [Automatic image and video capturing of body plans](https://bitbucket.org/autonomousroboticsevolution/evolutionary_robotics_framework/wiki/Automatic%20image%20and%20video%20capturing%20of%20body%20plans)
-* [Tasks and Environments available](https://bitbucket.org/autonomousroboticsevolution/evolutionary_robotics_framework/wiki/Tasks%20and%20Environments)
-* [CoppeliaSim Environments](https://bitbucket.org/autonomousroboticsevolution/evolutionary_robotics_framework/wiki/CoppeliaSim%20Environments)
-* [CoppeliaSim Models](https://bitbucket.org/autonomousroboticsevolution/evolutionary_robotics_framework/wiki/CoppeliaSim%20Models)
-* [Robot arm trajectory optimization](https://bitbucket.org/autonomousroboticsevolution/evolutionary_robotics_framework/wiki/Robot%20Arm%20Trajectory%20Optimization)
+* [Parameters for simulation](https://github.com/AutonomousRoboticEvolution/AREFramework/wiki/Obligatory-parameters-for-experiments-in-simulation)
+* [Interface for real experiments](https://github.com/AutonomousRoboticEvolution/AREFramework/wiki/Interface-for-real-experiments)
+* [Automatic image and video capturing of body plans](https://github.com/AutonomousRoboticEvolution/AREFramework/wiki/Automatic-image-and-video-capturing-of-body-plans)
+* [Tasks and Environments available](https://github.com/AutonomousRoboticEvolution/AREFramework/wiki/Tasks-and-Environments)
+* [CoppeliaSim Environments](https://github.com/AutonomousRoboticEvolution/AREFramework/wiki/CoppeliaSim-Environments)
+* [CoppeliaSim Models](https://github.com/AutonomousRoboticEvolution/AREFramework/wiki/CoppeliaSim-Models)
+* [Robot arm trajectory optimization](https://github.com/AutonomousRoboticEvolution/AREFramework/wiki/Robot-Arm-Trajectory-Optimization)
 
 
 ## Required software

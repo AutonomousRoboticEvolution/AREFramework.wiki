@@ -87,7 +87,7 @@ tar -xvf V-REP_PRO_EDU_V3_6_2_Ubuntu18_04.tar.xz
 
 Install MutliNEAT (not necessary for melai and nipes branch)  :
 ```
-git clone https://github.com/ci-group/MultiNEAT.git
+git clone https://github.com/peter-ch/MultiNEAT.git
 cd MultiNEAT
 mkdir build && cd build
 cmake ..

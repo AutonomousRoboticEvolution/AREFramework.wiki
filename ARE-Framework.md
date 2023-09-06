@@ -85,7 +85,7 @@ wget https://www.coppeliarobotics.com/files/V-REP_PRO_EDU_V3_6_2_Ubuntu18_04.tar
 tar -xvf V-REP_PRO_EDU_V3_6_2_Ubuntu18_04.tar.xz
 ```
 
-Install MutliNEAT :
+Install MutliNEAT (not necessary for melai and nipes branch)  :
 ```
 git clone https://github.com/ci-group/MultiNEAT.git
 cd MultiNEAT

@@ -90,12 +90,10 @@ sudo make install
 Install Polyvox :
 ```
 git clone https://github.com/portaloffreedom/polyvox.git
-cd polyvox
-mkdir build
+cd polyvox && mkdir build
 cd build
-cmake -DCMAKE_INSTALL_PREFIX=/usr/local  ..
-make 
-sudo make install
+cmake  ..
+make && sudo make install
 ```
 
 Install libdlibxx :

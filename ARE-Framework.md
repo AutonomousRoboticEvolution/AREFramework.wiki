@@ -25,7 +25,6 @@ If you want to install the framework on a Raspberry Pi, please refer to this [pa
 The following pages are explanation of the components of the framework:
 
 * [Parameters for simulation](https://github.com/AutonomousRoboticEvolution/AREFramework/wiki/Obligatory-parameters-for-experiments-in-simulation)
-* [Interface for real experiments](https://github.com/AutonomousRoboticEvolution/AREFramework/wiki/Interface-for-real-experiments)
 * [Automatic image and video capturing of body plans](https://github.com/AutonomousRoboticEvolution/AREFramework/wiki/Automatic-image-and-video-capturing-of-body-plans)
 * [Tasks and Environments available](https://github.com/AutonomousRoboticEvolution/AREFramework/wiki/Tasks-and-Environments)
 * [CoppeliaSim Environments](https://github.com/AutonomousRoboticEvolution/AREFramework/wiki/CoppeliaSim-Environments)

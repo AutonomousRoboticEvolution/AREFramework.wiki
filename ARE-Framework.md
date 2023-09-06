@@ -87,18 +87,19 @@ tar -xvf V-REP_PRO_EDU_V3_6_2_Ubuntu18_04.tar.xz
 
 Install MutliNEAT (not necessary for melai and nipes branch)  :
 ```
-pip3 install psutil
-git clone https://github.com/peter-ch/MultiNEAT.git
+git clone https://github.com/ci-group/MultiNEAT.git
 cd MultiNEAT
-python3 setup.py build_ext
-python3 setup.py install 
+git checkout v0.7
+mkdir build && cd build
+cmake ..
+make && sudo make install
 ```
 
 Install Polyvox :
 ```
 git clone https://github.com/portaloffreedom/polyvox.git
-cd polyvox && mkdir build
-cd build
+cd polyvox 
+mkdir build && cd build 
 cmake  ..
 make && sudo make install
 ```

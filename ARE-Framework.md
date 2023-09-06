@@ -100,21 +100,18 @@ Install libdlibxx :
 ```
 git clone https://github.com/m-renaud/libdlibxx.git
 cd libdlibxx
-mkdir build
-cd build
-cmake -DCMAKE_INSTALL_PREFIX=/usr/local  .. # you can install somewhere else if you'd like, but this is default
-make
-sudo make install
+mkdir build && cd build
+cmake ..
+make && sudo make install
 ```
+
 Install LIBCMAES
 ```
 git clone https://github.com/LeniLeGoff/libcmaes.git
 cd libcmaes
-mkdir build
-cd build
-cmake -DCMAKE_INSTALL_PREFIX=/usr/local  .. # you can install somewhere else if you'd like, but this is default
-make
-sudo make install
+mkdir build && cd build
+cmake ..
+make && sudo make install
 ```
 
 Install NN2

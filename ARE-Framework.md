@@ -89,11 +89,9 @@ Install MutliNEAT (not necessary for melai and nipes branch)  :
 ```
 git clone https://github.com/ci-group/MultiNEAT.git
 cd MultiNEAT
-mkdir build
-cd build
-cmake -DCMAKE_INSTALL_PREFIX=/usr/local  .. # you can install somewhere else if you'd like, but this is default
-make 
-sudo make install
+mkdir build && cd build
+cmake ..
+make && sudo make install
 ```
 
 Install Polyvox :

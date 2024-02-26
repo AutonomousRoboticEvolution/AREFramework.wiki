@@ -40,7 +40,7 @@ Mandatory dependencies:
 
 * V-REP 3.6.2 - [link](https://www.coppeliarobotics.com/files/V-REP_PRO_EDU_V3_6_2_Ubuntu18_04.tar.xz)
 * libdlibxx - [link](https://github.com/m-renaud/libdlibxx)
-* Boost ([link](https://www.boost.org/doc/libs/1_66_0/more/getting_started/unix-variants.html)) equal or greater than 1.77.
+* Boost ([link](https://www.boost.org/users/history/version_1_77_0.html) equal or greater than 1.77.
 * Eigen 3 (apt package libeigen3-dev)
 * TBB - (apt package libtbb-dev)
 

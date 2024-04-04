@@ -17,7 +17,7 @@ The network between PC and UR5 controller is set to use the fixed IP addresses s
 
 This is the program that does the process called "slicing", that is converting a 3D mesh (stl) into gcode which can be directly understood by the 3D printer. Cura Lulzbot is a graphical program that makes it easy to manually slice things. Under to hood it uses a terminal application called `cura-engine`, which is what is called by the RoboFab program when the slicing is done automatically.
 
-Installation instructions are included on the [Installation of system on RoboFab PC](https://bitbucket.org/autonomousroboticsevolution/evolutionary_robotics_framework/wiki/Installation%20of%20system%20on%20RoboFab%20PC) page.
+Installation instructions are included on the [Installation of system on RoboFab PC](https://github.com/AutonomousRoboticEvolution/AREFramework/wiki/Installation-of-system-on-RoboFab-PC) page.
 
 
 ## A note on MOARstruder issue

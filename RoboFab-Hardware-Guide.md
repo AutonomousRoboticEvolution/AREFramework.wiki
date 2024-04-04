@@ -3,7 +3,7 @@ Author: Matt
 
 This is a general guide for setting up and/or using RoboFab, and a place for making notes about how things were done and how they work. It aims to be helpful for understanding things if you didn't design them, or after you've forgotten.
 
-See also [RoboFab calibration](https://bitbucket.org/autonomousroboticsevolution/evolutionary_robotics_framework/wiki/RoboFab%20calibration).
+See also [RoboFab calibration](https://github.com/AutonomousRoboticEvolution/AREFramework/wiki/RoboFab-calibration).
 
 # General System Overview
 Author: Matt
